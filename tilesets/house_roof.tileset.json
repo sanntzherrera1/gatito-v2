@@ -1,0 +1,10 @@
+{
+  "name": "Casa: techo",
+  "image": "assets/SproutLands-Sprites/Tilesets/Wooden_House_Roof_Tilset.png",
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "columns": 7,
+  "rows": 5,
+  "margin": 0,
+  "spacing": 0
+}

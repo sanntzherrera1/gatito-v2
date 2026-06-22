@@ -1,0 +1,14 @@
+{
+  "levels": [
+    {
+      "id": "gym",
+      "name": "Gym",
+      "file": "levels/gym.level.json"
+    },
+    {
+      "id": "nivel1",
+      "name": "Nivel 1",
+      "file": "levels/nivel1.level.json"
+    }
+  ]
+}

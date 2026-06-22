@@ -1,0 +1,13 @@
+{
+  "name": "Tierra arada (gruesa)",
+  "image": "assets/SproutLands-Sprites/Tilesets/Tilled_Dirt_Wide.png",
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "columns": 11,
+  "rows": 7,
+  "margin": 0,
+  "spacing": 0,
+  "group": "Tierra arada",
+  "variant": "v3 (gruesa)",
+  "autotile": { "nineslice": { "col": 0, "row": 0 }, "single": { "col": 1, "row": 1 } }
+}

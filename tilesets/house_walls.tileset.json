@@ -1,0 +1,10 @@
+{
+  "name": "Casa: muros",
+  "image": "assets/SproutLands-Sprites/Tilesets/Wooden_House_Walls_Tilset.png",
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "columns": 5,
+  "rows": 3,
+  "margin": 0,
+  "spacing": 0
+}

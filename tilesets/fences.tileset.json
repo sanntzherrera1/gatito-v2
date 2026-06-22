@@ -1,0 +1,10 @@
+{
+  "name": "Cercas",
+  "image": "assets/SproutLands-Sprites/Tilesets/Fences.png",
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "columns": 4,
+  "rows": 4,
+  "margin": 0,
+  "spacing": 0
+}

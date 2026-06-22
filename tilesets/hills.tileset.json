@@ -1,0 +1,10 @@
+{
+  "name": "Colinas",
+  "image": "assets/SproutLands-Sprites/Tilesets/Hills.png",
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "columns": 11,
+  "rows": 9,
+  "margin": 0,
+  "spacing": 0
+}

@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "start": "serve -l 3000 ."
+  },
+  "dependencies": {
+    "phaser": "^4.1.0"
+  },
+  "devDependencies": {
+    "serve": "^14.2.6"
+  }
+}

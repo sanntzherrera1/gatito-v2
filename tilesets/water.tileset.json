@@ -1,0 +1,10 @@
+{
+  "name": "Agua",
+  "image": "assets/SproutLands-Sprites/Tilesets/Water.png",
+  "tileWidth": 16,
+  "tileHeight": 16,
+  "columns": 4,
+  "rows": 1,
+  "margin": 0,
+  "spacing": 0
+}

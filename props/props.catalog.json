@@ -1,0 +1,1450 @@
+{
+  "tileSize": 16,
+  "_comment": "Catálogo de props de SproutLands-Sprites. Dos tipos de prop: (1) 'rect':[x,y,w,h] = un solo recorte fijo (objetos curados de hojas con muchos objetos distintos); (2) 'sheet':{frame:[fw,fh], rect?:[x,y,w,h]} = hoja de animación/variantes que se corta en frames (se muestran todas las versiones no vacías). La huella en celdas se deriva del tamaño de frame / tileSize.",
+  "categories": [
+    {
+      "id": "animals",
+      "name": "Animales",
+      "icon": "🐔",
+      "props": [
+        {
+          "id": "gallina",
+          "name": "Gallina",
+          "image": "assets/SproutLands-Sprites/Animals/Chicken/chicken default.png",
+          "sheet": {
+            "frame": [
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "pollito",
+          "name": "Pollito",
+          "image": "assets/SproutLands-Sprites/Animals/Chicken_Baby/Chicken_Baby.png",
+          "sheet": {
+            "frame": [
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "huevo",
+          "name": "Huevo",
+          "image": "assets/SproutLands-Sprites/Animals/Chicken_Egg/Egg_Spritesheet.png",
+          "sheet": {
+            "frame": [
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "vaca",
+          "name": "Vaca",
+          "image": "assets/SproutLands-Sprites/Animals/Cow/Free Cow Sprites.png",
+          "sheet": {
+            "frame": [
+              32,
+              32
+            ]
+          }
+        },
+        {
+          "id": "ternero",
+          "name": "Ternero",
+          "image": "assets/SproutLands-Sprites/Animals/Cow_Baby/baby brown cow animations sprites.png",
+          "sheet": {
+            "frame": [
+              32,
+              32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "name": "Ítems",
+      "icon": "🎒",
+      "props": [
+        {
+          "id": "items_all",
+          "name": "Ítems (hoja)",
+          "image": "assets/SproutLands-Sprites/Objects/Items/All items.png",
+          "sheet": {
+            "frame": [
+              16,
+              16
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "name": "Árboles",
+      "icon": "🌳",
+      "props": [
+        {
+          "id": "arbol",
+          "name": "Árbol",
+          "image": "assets/SproutLands-Sprites/Objects/Tree animations/tree_sprites.png",
+          "sheet": {
+            "frame": [
+              48,
+              48
+            ]
+          },
+          "chop": {
+            "image": "assets/SproutLands-Sprites/Objects/Tree animations/tree_fall_animation_sprite_sheet.png",
+            "frame": [
+              64,
+              48
+            ],
+            "from": 0,
+            "to": 12,
+            "fps": 12,
+            "stump": {
+              "image": "assets/SproutLands-Sprites/Objects/Trees, stumps and bushes.png",
+              "rect": [
+                16,
+                96,
+                16,
+                16
+              ]
+            }
+          }
+        },
+        {
+          "id": "manzano",
+          "name": "Manzano",
+          "image": "assets/SproutLands-Sprites/Objects/Tree animations/tree_appel_sprites.png",
+          "sheet": {
+            "frame": [
+              48,
+              48
+            ]
+          },
+          "chop": {
+            "from": 36,
+            "to": 47,
+            "fps": 8
+          },
+          "fruit": {
+            "image": "assets/SproutLands-Sprites/Objects/Items/fruit and berries items.png",
+            "rect": [
+              0,
+              0,
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "naranjo",
+          "name": "Naranjo",
+          "image": "assets/SproutLands-Sprites/Objects/Tree animations/tree_orange_sprites.png",
+          "sheet": {
+            "frame": [
+              48,
+              48
+            ]
+          },
+          "chop": {
+            "from": 36,
+            "to": 47,
+            "fps": 8
+          },
+          "fruit": {
+            "image": "assets/SproutLands-Sprites/Objects/Items/fruit and berries items.png",
+            "rect": [
+              16,
+              0,
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "duraznero",
+          "name": "Duraznero",
+          "image": "assets/SproutLands-Sprites/Objects/Tree animations/tree_peach_sprites.png",
+          "sheet": {
+            "frame": [
+              48,
+              48
+            ]
+          },
+          "chop": {
+            "from": 36,
+            "to": 47,
+            "fps": 8
+          },
+          "fruit": {
+            "image": "assets/SproutLands-Sprites/Objects/Items/fruit and berries items.png",
+            "rect": [
+              48,
+              0,
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "arboles_v2",
+          "name": "Árboles v2",
+          "image": "assets/SproutLands-SorrySprites/Early Access/Plant update 2/Trees, stumps and bushes v2.png",
+          "frames": [
+            [
+              0,
+              0,
+              16,
+              16
+            ],
+            [
+              16,
+              0,
+              16,
+              16
+            ],
+            [
+              32,
+              0,
+              16,
+              32
+            ],
+            [
+              48,
+              0,
+              16,
+              16
+            ],
+            [
+              64,
+              0,
+              16,
+              16
+            ],
+            [
+              96,
+              0,
+              96,
+              80
+            ],
+            [
+              144,
+              0,
+              16,
+              16
+            ],
+            [
+              0,
+              16,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16,
+              16
+            ],
+            [
+              48,
+              16,
+              16,
+              32
+            ],
+            [
+              64,
+              16,
+              32,
+              32
+            ],
+            [
+              144,
+              16,
+              16,
+              16
+            ],
+            [
+              0,
+              32,
+              16,
+              16
+            ],
+            [
+              16,
+              32,
+              16,
+              16
+            ],
+            [
+              32,
+              32,
+              16,
+              16
+            ],
+            [
+              0,
+              48,
+              16,
+              16
+            ],
+            [
+              32,
+              48,
+              16,
+              16
+            ],
+            [
+              64,
+              48,
+              16,
+              16
+            ],
+            [
+              0,
+              64,
+              16,
+              16
+            ],
+            [
+              16,
+              64,
+              16,
+              16
+            ],
+            [
+              32,
+              64,
+              16,
+              16
+            ],
+            [
+              48,
+              64,
+              16,
+              16
+            ],
+            [
+              64,
+              64,
+              16,
+              16
+            ],
+            [
+              80,
+              64,
+              16,
+              16
+            ],
+            [
+              0,
+              80,
+              32,
+              32
+            ],
+            [
+              32,
+              80,
+              32,
+              32
+            ],
+            [
+              64,
+              80,
+              32,
+              32
+            ],
+            [
+              96,
+              80,
+              32,
+              32
+            ],
+            [
+              128,
+              80,
+              16,
+              16
+            ],
+            [
+              144,
+              80,
+              16,
+              16
+            ],
+            [
+              160,
+              80,
+              16,
+              16
+            ],
+            [
+              128,
+              96,
+              16,
+              16
+            ],
+            [
+              144,
+              96,
+              16,
+              16
+            ],
+            [
+              0,
+              112,
+              16,
+              16
+            ],
+            [
+              16,
+              112,
+              16,
+              16
+            ],
+            [
+              32,
+              112,
+              32,
+              16
+            ],
+            [
+              64,
+              112,
+              32,
+              16
+            ],
+            [
+              96,
+              112,
+              16,
+              16
+            ],
+            [
+              112,
+              112,
+              32,
+              16
+            ],
+            [
+              144,
+              112,
+              32,
+              16
+            ]
+          ]
+        },
+        {
+          "id": "bioma_pino",
+          "name": "Bioma pino",
+          "image": "assets/SproutLands-SorrySprites/Early Access/Plant update 2/Pine Tree Biome.png",
+          "frames": [
+            [
+              0,
+              0,
+              16,
+              16
+            ],
+            [
+              16,
+              0,
+              16,
+              16
+            ],
+            [
+              32,
+              0,
+              16,
+              16
+            ],
+            [
+              48,
+              0,
+              16,
+              16
+            ],
+            [
+              112,
+              0,
+              48,
+              48
+            ],
+            [
+              0,
+              16,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16,
+              16
+            ],
+            [
+              48,
+              16,
+              16,
+              16
+            ],
+            [
+              64,
+              16,
+              16,
+              32
+            ],
+            [
+              80,
+              16,
+              32,
+              32
+            ],
+            [
+              0,
+              32,
+              16,
+              16
+            ],
+            [
+              16,
+              32,
+              16,
+              16
+            ],
+            [
+              32,
+              32,
+              16,
+              16
+            ],
+            [
+              48,
+              32,
+              16,
+              16
+            ],
+            [
+              0,
+              48,
+              16,
+              16
+            ],
+            [
+              16,
+              48,
+              16,
+              16
+            ],
+            [
+              32,
+              48,
+              16,
+              16
+            ],
+            [
+              48,
+              48,
+              32,
+              16
+            ],
+            [
+              80,
+              48,
+              16,
+              16
+            ],
+            [
+              96,
+              48,
+              32,
+              16
+            ],
+            [
+              128,
+              48,
+              32,
+              16
+            ]
+          ]
+        },
+        {
+          "id": "troncos",
+          "name": "Tocones / Troncos",
+          "image": "assets/SproutLands-Sprites/Objects/Trees, stumps and bushes.png",
+          "frames": [
+            [
+              0,
+              96,
+              16,
+              16
+            ],
+            [
+              16,
+              96,
+              16,
+              16
+            ],
+            [
+              32,
+              96,
+              32,
+              16
+            ],
+            [
+              64,
+              96,
+              32,
+              16
+            ],
+            [
+              96,
+              96,
+              16,
+              16
+            ],
+            [
+              112,
+              96,
+              32,
+              16
+            ],
+            [
+              144,
+              96,
+              32,
+              16
+            ],
+            [
+              0,
+              80,
+              32,
+              16
+            ],
+            [
+              32,
+              80,
+              32,
+              16
+            ],
+            [
+              16,
+              48,
+              64,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casas",
+      "name": "Casas",
+      "icon": "🏠",
+      "props": [
+        {
+          "id": "casa_pequena",
+          "name": "Casa pequeña",
+          "overlap": false,
+          "image": "assets/SproutLands-SorrySprites/Early Access/Village pack/houses/small house/small_House_with_door.png",
+          "frames": [
+            [
+              0,
+              0,
+              64,
+              64
+            ],
+            [
+              64,
+              0,
+              64,
+              64
+            ],
+            [
+              128,
+              0,
+              64,
+              64
+            ],
+            [
+              0,
+              64,
+              64,
+              64
+            ],
+            [
+              64,
+              64,
+              64,
+              64
+            ],
+            [
+              128,
+              64,
+              64,
+              64
+            ],
+            [
+              0,
+              128,
+              64,
+              64
+            ],
+            [
+              64,
+              128,
+              64,
+              64
+            ],
+            [
+              128,
+              128,
+              64,
+              64
+            ]
+          ]
+        },
+        {
+          "id": "casa_ladrillo",
+          "name": "Casa de ladrillo",
+          "overlap": false,
+          "image": "assets/SproutLands-SorrySprites/Early Access/Village pack/houses/Grey brick house/grey_brick_houses_with_doors.png",
+          "frames": [
+            [
+              0,
+              0,
+              96,
+              80
+            ],
+            [
+              96,
+              0,
+              96,
+              80
+            ],
+            [
+              192,
+              0,
+              96,
+              80
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "name": "Animación",
+      "icon": "✨",
+      "props": [
+        {
+          "id": "aldeano",
+          "name": "Aldeano (camina)",
+          "foot": [
+            1,
+            1
+          ],
+          "image": "assets/SproutLands-Sprites/Characters/Basic Charakter Spritesheet.png",
+          "anim": {
+            "frame": [
+              48,
+              48
+            ],
+            "frames": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "fps": 6
+          }
+        },
+        {
+          "id": "lenador",
+          "name": "Leñador (hacha)",
+          "foot": [
+            1,
+            1
+          ],
+          "image": "assets/SproutLands-Sprites/Characters/Basic Charakter Actions.png",
+          "anim": {
+            "frame": [
+              48,
+              48
+            ],
+            "frames": [
+              0,
+              1
+            ],
+            "fps": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "objects",
+      "name": "Objetos",
+      "icon": "📦",
+      "props": [
+        {
+          "id": "cofre",
+          "name": "Cofre",
+          "image": "assets/SproutLands-Sprites/Objects/Chest.png",
+          "sheet": {
+            "frame": [
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "pozo",
+          "name": "Pozo de agua",
+          "image": "assets/SproutLands-Sprites/Objects/Water well.png",
+          "rect": [
+            0,
+            0,
+            32,
+            32
+          ]
+        },
+        {
+          "id": "muebles",
+          "name": "Muebles",
+          "image": "assets/SproutLands-Sprites/Objects/Basic_Furniture.png",
+          "frames": [
+            [
+              0,
+              0,
+              16,
+              16
+            ],
+            [
+              16,
+              0,
+              16,
+              16
+            ],
+            [
+              32,
+              0,
+              16,
+              16
+            ],
+            [
+              48,
+              0,
+              16,
+              16
+            ],
+            [
+              64,
+              0,
+              16,
+              16
+            ],
+            [
+              80,
+              0,
+              16,
+              16
+            ],
+            [
+              0,
+              16,
+              16,
+              32
+            ],
+            [
+              16,
+              16,
+              16,
+              32
+            ],
+            [
+              32,
+              16,
+              16,
+              32
+            ],
+            [
+              48,
+              16,
+              16,
+              16
+            ],
+            [
+              64,
+              16,
+              16,
+              16
+            ],
+            [
+              80,
+              16,
+              16,
+              16
+            ],
+            [
+              48,
+              32,
+              16,
+              16
+            ],
+            [
+              64,
+              32,
+              16,
+              16
+            ],
+            [
+              80,
+              32,
+              16,
+              16
+            ],
+            [
+              96,
+              32,
+              16,
+              16
+            ],
+            [
+              112,
+              32,
+              16,
+              16
+            ],
+            [
+              0,
+              48,
+              16,
+              32
+            ],
+            [
+              16,
+              48,
+              16,
+              32
+            ],
+            [
+              32,
+              48,
+              16,
+              32
+            ],
+            [
+              48,
+              48,
+              16,
+              16
+            ],
+            [
+              64,
+              48,
+              16,
+              16
+            ],
+            [
+              80,
+              48,
+              16,
+              16
+            ],
+            [
+              96,
+              48,
+              16,
+              16
+            ],
+            [
+              112,
+              48,
+              16,
+              16
+            ],
+            [
+              0,
+              80,
+              48,
+              16
+            ],
+            [
+              48,
+              80,
+              32,
+              16
+            ],
+            [
+              80,
+              80,
+              32,
+              16
+            ],
+            [
+              112,
+              80,
+              32,
+              16
+            ]
+          ]
+        },
+        {
+          "id": "plantas",
+          "name": "Plantas",
+          "image": "assets/SproutLands-Sprites/Objects/Basic_Plants.png",
+          "frames": [
+            [
+              0,
+              0,
+              16,
+              16
+            ],
+            [
+              16,
+              0,
+              16,
+              16
+            ],
+            [
+              32,
+              0,
+              16,
+              16
+            ],
+            [
+              48,
+              0,
+              16,
+              16
+            ],
+            [
+              64,
+              0,
+              16,
+              16
+            ],
+            [
+              80,
+              0,
+              16,
+              16
+            ],
+            [
+              0,
+              16,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16,
+              16
+            ],
+            [
+              32,
+              16,
+              16,
+              16
+            ],
+            [
+              48,
+              16,
+              16,
+              16
+            ],
+            [
+              64,
+              16,
+              16,
+              16
+            ],
+            [
+              80,
+              16,
+              16,
+              16
+            ]
+          ]
+        },
+        {
+          "id": "naturaleza",
+          "name": "Hongos/Flores/Piedras",
+          "mineFrames": [
+            7,
+            13,
+            21
+          ],
+          "image": "assets/SproutLands-Sprites/Objects/Mushrooms, Flowers, Stones.png",
+          "frames": [
+            [
+              0,
+              0,
+              16,
+              16
+            ],
+            [
+              16,
+              0,
+              16,
+              16
+            ],
+            [
+              32,
+              0,
+              16,
+              16
+            ],
+            [
+              48,
+              0,
+              16,
+              16
+            ],
+            [
+              64,
+              0,
+              16,
+              16
+            ],
+            [
+              80,
+              0,
+              16,
+              16
+            ],
+            [
+              96,
+              0,
+              16,
+              16
+            ],
+            [
+              128,
+              0,
+              64,
+              48
+            ],
+            [
+              0,
+              16,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16,
+              16
+            ],
+            [
+              32,
+              16,
+              16,
+              16
+            ],
+            [
+              48,
+              16,
+              16,
+              16
+            ],
+            [
+              64,
+              16,
+              32,
+              16
+            ],
+            [
+              96,
+              16,
+              32,
+              32
+            ],
+            [
+              0,
+              32,
+              16,
+              16
+            ],
+            [
+              16,
+              32,
+              16,
+              16
+            ],
+            [
+              32,
+              32,
+              16,
+              16
+            ],
+            [
+              48,
+              32,
+              16,
+              16
+            ],
+            [
+              0,
+              48,
+              16,
+              16
+            ],
+            [
+              16,
+              48,
+              16,
+              16
+            ],
+            [
+              32,
+              48,
+              16,
+              16
+            ],
+            [
+              48,
+              48,
+              16,
+              32
+            ],
+            [
+              64,
+              48,
+              16,
+              16
+            ],
+            [
+              80,
+              48,
+              16,
+              16
+            ],
+            [
+              96,
+              48,
+              16,
+              16
+            ],
+            [
+              112,
+              48,
+              16,
+              16
+            ],
+            [
+              128,
+              48,
+              16,
+              16
+            ],
+            [
+              144,
+              48,
+              16,
+              16
+            ],
+            [
+              160,
+              48,
+              16,
+              16
+            ],
+            [
+              176,
+              48,
+              16,
+              16
+            ],
+            [
+              0,
+              64,
+              16,
+              16
+            ],
+            [
+              16,
+              64,
+              16,
+              16
+            ],
+            [
+              32,
+              64,
+              16,
+              16
+            ],
+            [
+              64,
+              64,
+              16,
+              16
+            ],
+            [
+              80,
+              64,
+              16,
+              16
+            ],
+            [
+              96,
+              64,
+              16,
+              16
+            ],
+            [
+              112,
+              64,
+              16,
+              16
+            ],
+            [
+              128,
+              64,
+              16,
+              16
+            ],
+            [
+              144,
+              64,
+              16,
+              16
+            ],
+            [
+              160,
+              64,
+              16,
+              16
+            ],
+            [
+              176,
+              64,
+              16,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "UI / Decoración",
+      "icon": "🪧",
+      "hidden": true,
+      "_comment": "Elementos de UI de SproutLands-UI, separados pero ocultos en el editor por ahora. Se usan para el score y se podrán insertar en el futuro quitando hidden.",
+      "props": [
+        {
+          "id": "ui_panel",
+          "name": "Panel",
+          "image": "assets/SproutLands-UI/Sprite sheets/Sprite sheet for Basic Pack.png",
+          "frames": [
+            [
+              160,
+              176,
+              96,
+              32
+            ],
+            [
+              256,
+              176,
+              96,
+              32
+            ],
+            [
+              352,
+              176,
+              176,
+              64
+            ],
+            [
+              0,
+              48,
+              48,
+              48
+            ],
+            [
+              48,
+              48,
+              48,
+              48
+            ]
+          ]
+        },
+        {
+          "id": "ui_play",
+          "name": "Botón Play",
+          "image": "assets/SproutLands-UI/Sprite sheets/UI Big Play Button.png",
+          "frames": [
+            [
+              0,
+              0,
+              96,
+              32
+            ],
+            [
+              96,
+              0,
+              96,
+              32
+            ],
+            [
+              0,
+              32,
+              96,
+              32
+            ],
+            [
+              96,
+              32,
+              96,
+              32
+            ]
+          ]
+        },
+        {
+          "id": "ui_iconos",
+          "name": "Íconos",
+          "image": "assets/SproutLands-UI/Sprite sheets/Icons/All Icons.png",
+          "frames": [
+            [
+              112,
+              16,
+              16,
+              16
+            ],
+            [
+              160,
+              16,
+              16,
+              16
+            ],
+            [
+              176,
+              16,
+              16,
+              16
+            ],
+            [
+              176,
+              0,
+              16,
+              16
+            ],
+            [
+              128,
+              32,
+              16,
+              16
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
